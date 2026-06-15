@@ -2,7 +2,7 @@ AWSTemplateFormatVersion: '2010-09-09'
 Description: Creates a VPC in the AWS us-west-2 Region spanning 3 Availability Zones
 # Description of what this change includes
 # Revision number
-# Date 
+# Date
 
 Resources:
 
